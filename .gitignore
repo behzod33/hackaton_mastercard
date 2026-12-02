@@ -70,5 +70,5 @@ logs/
 outputs/
 output/
 
-# --- файлы >10 МБ ---
+# --- Файлы больше 50 МБ (лимит GitHub): откуда скачать — DATASETS.md ---
 /data/DECENTRATHON_3.0.parquet
