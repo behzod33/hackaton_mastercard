@@ -1,0 +1,74 @@
+
+# ===== общие правила =====
+# Общие правила репозитория data-science проекта
+
+# --- Секреты: никогда не коммитим ---
+.env
+.env.*
+!.env.example
+credentials.txt
+*.pem
+*.key
+secrets.*
+
+# --- Python / окружения ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# --- Jupyter / IDE / ОС ---
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Логи и артефакты обучения ---
+catboost_info/
+lightning_logs/
+mlruns/
+mlartifacts/
+wandb/
+runs/
+logs/
+*.log
+
+# --- Веса моделей и тяжёлые бинарники (откуда взять — DATASETS.md / README) ---
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.h5
+*.keras
+*.joblib
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.model
+*.mp4
+*.zip
+*.tar
+*.tgz
+*.gz
+*.7z
+*.rar
+
+# --- Данные / БД / результаты ---
+*.sqlite3
+*.db
+outputs/
+output/
+
+# --- файлы >10 МБ ---
+/data/DECENTRATHON_3.0.parquet
