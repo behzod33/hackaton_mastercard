@@ -1,7 +1,7 @@
 """Сборка презентации (PPTX) из результатов ноутбука notebooks/segmentation.ipynb.
 
 Запуск из корня проекта:  python presentation/make_presentation.py
-Экспорт в PDF (Windows + PowerPoint):  см. README.txt
+Экспорт в PDF (Windows + PowerPoint):  см. PROJECT_GUIDE.md
 """
 import json
 import os
@@ -332,7 +332,7 @@ bullets(s, Inches(0.6), Inches(1.4), Inches(6.2), Inches(5.5), [
     'outputs/data_dictionary.xlsx|входные поля, все метрики (тип, формула), справочник сегментов.',
     'outputs/card_features.parquet|все метрики по картам.',
     'outputs/*.csv|сводка сегментов, сравнение и стабильность моделей, проверки качества данных.',
-    'README.txt + requirements.txt|инструкция запуска и версии библиотек.',
+    'README.md, PROJECT_GUIDE.md + requirements.txt|инструкция запуска и версии библиотек.',
 ], size=13, space=8)
 bullets(s, Inches(7.1), Inches(1.4), Inches(5.8), Inches(5.5), [
     'Запуск:|pip install -r requirements.txt, затем jupyter nbconvert --execute notebooks/segmentation.ipynb.',
